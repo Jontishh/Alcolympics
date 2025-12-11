@@ -1,0 +1,2 @@
+stuttering and cracking audio on WSL in Trials of Balburt:
+run: sudo systemctl stop systemd-timesyncd
